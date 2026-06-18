@@ -1,5 +1,3 @@
-Here's a polished README you can use for your project:
-
 # LeetCode Roaster 🔥
 
 A browser-powered LeetCode roasting machine that judges your coding performance harder than the online judge.
